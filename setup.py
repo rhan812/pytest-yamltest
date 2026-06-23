@@ -8,7 +8,7 @@ setup(name="pytest-yamltest",
       include_package_data=True,
       py_modules=['pytest_yamltest'],
       install_requires=[
-          "pytest==3.3.2",
+          "pytest==9.0.3",
           "allure-pytest==2.2.3b1",
           "pyyaml",
           "objectpath",
